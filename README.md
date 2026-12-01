@@ -1,4 +1,4 @@
-# EASY DESKTORP MONITOR 🖥️
+# LIGHTWEIGHT ACTIVITY MONITOR 🖥️
 
 A simple Python script that tracks which window you are actively using on your computer. It runs in the background and saves a neat log of your screen activity!
 
